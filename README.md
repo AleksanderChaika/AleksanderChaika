@@ -6,19 +6,19 @@ Open to Front-End Developer roles.
 
 ## Featured projects
 
+**[Repo Explorer](https://github.com/AleksanderChaika/repo-explorer)** · [Live demo](https://repo-explorer-theta.vercel.app)  
+GitHub repository search built with React and TypeScript: sorting and paging, a page for each repository, API rate limit handling and accessible focus management. 590+ tests (Vitest, React Testing Library, MSW) and GitHub Actions CI.
+
 **[Phone Catalog](https://github.com/AleksanderChaika/Phone-catalog)** · [Live demo](https://aleksanderchaika.github.io/Phone-catalog/)  
 E-commerce catalog on React and TypeScript: sorting and pagination stored in the URL, cart and favorites, loading and error states. 81 tests (Vitest + React Testing Library) and GitHub Actions CI.
 
 **[Image to Text Converter](https://github.com/AleksanderChaika/image-to-text-converter)** · [Live demo](https://image-to-text-converter-one.vercel.app/)  
 Angular 21 frontend and Express API that extract text from images with Google Cloud Vision. File validation on both sides, clear error messages, unit tests, deployed on Vercel and Cloud Run.
 
-**[Filter Modal](https://github.com/AleksanderChaika/wwt-frontend-tech-task-public)**  
-Test assignment: React 19, Zustand, TanStack Query, i18next, Tailwind CSS.
-
 ## Tech stack
 
-**Main:** React, TypeScript, JavaScript (ES6+), React Router, HTML5, CSS3/SCSS, BEM, Git  
-**Also worked with:** Angular, RxJS, Node.js/Express, Zustand, TanStack Query, i18next, Tailwind CSS, Vitest, React Testing Library, GitHub Actions, Vite
+**Core:** React, TypeScript, JavaScript (ES6+), React Router, REST API (Fetch, async/await), HTML5, CSS3, SCSS (Modules, BEM), responsive design, accessibility (ARIA, keyboard focus), building UI from Figma designs, Git/GitHub  
+**Working knowledge:** Redux Toolkit, TanStack Query, Zustand, Vitest, React Testing Library, MSW, GitHub Actions, Tailwind CSS, i18next, Vite, ESLint, Prettier, Stylelint, Angular, RxJS, Node.js/Express
 
 ## Contact
 
